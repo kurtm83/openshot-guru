@@ -1,0 +1,12 @@
+{
+  "name": "openshot-guru",
+  "description": "OpenShot GUI teacher and troubleshooter for AI agents",
+  "owner": { "name": "kurtm83" },
+  "plugins": [
+    {
+      "name": "openshot-guru",
+      "source": "./",
+      "description": "Teach the OpenShot 3.4 GUI, diagnose a saved .osp, and cite the measured traps of this libopenshot build"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "openshot-guru",
+  "version": "1.0.0",
+  "description": "OpenShot GUI teacher and troubleshooter: where to click, why a preview is black, why captions never appear, how a GUI action maps to the .osp document, and a stdlib inspector for any .osp.",
+  "author": { "name": "kurtm83" },
+  "license": "MIT",
+  "keywords": ["openshot", "libopenshot", "video-editing", "gui", "osp", "troubleshooting", "teaching"]
+}
